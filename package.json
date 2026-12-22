@@ -73,7 +73,7 @@
     "gen": "node scripts/gen-docs.mjs && npm run build && node scripts/gen-bodies.mjs && node scripts/gen-app-runtime.mjs && npm run build && node scripts/gen-catalog.mjs && node scripts/spec-coverage.mjs && node scripts/bundle.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "jose": "6.3.1",
     "zod": "4.6.7"
   },
